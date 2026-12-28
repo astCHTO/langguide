@@ -37,17 +37,7 @@ body {
   grid-template-columns: repeat(3, 1fr);
 }
 
-.verb-to-be {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-}
-
-.regular-verbs-by-conjugation {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-}
-
-.modal-verbs {
+.verbs {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
 }
